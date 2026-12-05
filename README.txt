@@ -1,3 +1,11 @@
+V47 – Revisione scientifica mirata di occhio, faringe e pavimento pelvico: 33 campi modificati in 20 schede. Vedi rapporto e registro V47.
+
+V45 – Revisione scientifica parziale di dorso, torace e addome. 62 correzioni in 38 schede; consultare il rapporto e il registro V45.
+
+V44 — Revisione scientifica parziale arto inferiore; 61 campi in 41 schede aggiornati. Consultare Rapporto_revisione_scientifica_V44.md e Registro_revisione_V44.csv. 2.911/2.914 associazioni; non è una validazione scientifica integrale.
+
+V42 — Revisione scientifica preliminare e parziale. Consultare Rapporto_revisione_scientifica_V42.md e Registro_revisione_V42.csv.
+
 Atlante 3D – Stefano Albi, V37. Sei lingue; traduzioni di tutti i campi muscolari e dei legamenti presenti nell’inventario completate. Copertura dell’inventario delle schede: 100%. Nomi esterni del modello non verificati integralmente. Da revisionare scientificamente. Modelli 3D remoti.
 
 V37: schede dello scheletro; verifica associazioni GLB da effettuare tramite CSV.
@@ -33,3 +41,10 @@ V40: 172 nuove schede (65 organi, 107 linfatico); associazione delle 231 voci ma
 
 
 V41: approfondimento di 27 schede linfonodali in sei lingue. Verifica offline delle 2914 righe originali dei CSV: 2911 associazioni, tre elementi vascolari non identificati. Corretto alias della conca nasale inferiore. Pulsanti per localizzare le tre voci vascolari e esportare JSON con metadati e bounding box; la prossimità non dimostra l’identità anatomica. Non ancora collaudato sul modello remoto o su dispositivi reali. Revisione scientifica e licenze da verificare. Riferimento: https://www.ncbi.nlm.nih.gov/books/NBK557720/ .
+
+
+V43 — Revisione scientifica parziale: 39 correzioni su 26 record muscolari. Consultare Rapporto_revisione_scientifica_V43.md e Registro_revisione_V43.csv. Non costituisce validazione scientifica integrale.
+
+V48 — Revisione scientifica parziale dello scheletro: 52 campi su 49 schede, sei lingue. Vedere rapporto e registro V48. Restano da effettuare la revisione integrale, la validazione indipendente e il collaudo reale.
+
+V49 — Revisione scientifica parziale di legamenti e articolazioni: 16 campi su 15 schede, sei lingue. Vedere rapporto e registro V49. Test locali; revisione integrale e collaudo reale non conclusi.
